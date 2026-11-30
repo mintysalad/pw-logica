@@ -1,32 +1,47 @@
-perguntas = [
-    "Capital do Brasil"
-    "Capital da Argentina"
-    "Capital do Japão"
-    "Capital da França"
-    "Capital da Alemanha"
-]
+tarefas = []
+feitas = []
 
-respostas = ["Brasilia", "Buenos Aires", "Tóquio", "Paris", "Berlim"]
+while True:
+    print("\n===== MINHAS TAREFAS =====")
+    print ("1 - Adicionar tarefa")
+    print ("2 - Ver tarefa")
+    print ("3 - Concluir tarefa")
+    print ("4 - Remover tarefa")
+    print ("5 - Sair")
+    opcao = input("Escolha: ")
 
-acertou = 0
-print("==== QUIZ DE CAPITAIS ====")
-
-for i in range(len(perguntas)):
-    resposta = input(f"{i + 1}. {perguntas[i]}? ")
-
-    if resposta.lower().strip() == respostas[i]:
-        print("Correto!")
-        acertos += 1
+    if opcao == "1":
+        tarefa = input("Nova tarefa: ")
+        tarefas.append(tarefa)
+        feitas.append(False)
+        print(f"{tarefa} adicionada!")
+    elif opcao == "2":
+        if len(tarefas) == 0:
+            print("Nenhuma tarefa.")
+        else:
+            for i in range(len(tarefas)):
+                status = "[x]" if feitas[i] else "[ ]"
+                print(f"{i + 1}. {status} {tarefas[i]}")
+            total = len(tarefas)
+            concluidas = feitas.count(True)
+            print(f"\n{concluidas}/{total} concluídas")
+    elif opcao == 3:
+        num = int(input("Número da tarefa: "))
+        if num >= 1 and num <= len(tarefas):
+            feitas[num - 1] = True
+            print(f"{tarefas[num - 1]} concluída")
+        else:
+            print("Número inválido.")
+    elif opcao == 4:
+        num = int(input("Número da tarefa: "))
+        if num >= 1 and num <= len(tarefas):
+            removida = tarefas.pop(num - 1)
+            feitas.pop(num - 1)
+            print(f"{removida} removida")
+        else:
+            print("Número inválido.")
+    elif opcao == 5:
+        print("Tchau!")
+        break
     else:
-        print(f"Errado! Era {perguntas[i].title()}")
-
-print(f"\nVocê acertou {acertos} de {len(perguntas)}")
-nota = acertos / len(perguntas) * 10
-print(f"Nota: {nota:.1f}")
-
-if nota >= 7:
-    print("Aprovado.")
-elif nota >= 5:
-    print("Recuperação.")
-else:
-    print("Reprovado.")
+        print("Opção inválido.")
