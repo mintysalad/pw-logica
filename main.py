@@ -6,6 +6,9 @@ def situacao(nota):
     else:
         return "Reprovado"
     
-print(situacao(8.5))
-print(situacao(5))
-print(situacao(3))
+nome = input("Qual seu nome? ")
+nota = float(input("Qual sua nota? "))
+
+print(f"{nome} tirou {nota}")
+    
+print(situacao(nota))
