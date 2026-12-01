@@ -1,4 +1,6 @@
 tabuleiro = [[" "," "," ", ], [" "," "," ", ], [" "," "," ", ]]
+jogador = "X"
+jogadas = 0
 
 def mostrar(tabuleiro):
     print()
