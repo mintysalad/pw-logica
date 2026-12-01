@@ -1,13 +1,11 @@
-frase = input("Digite uma frase: ")
-
-palavras = frase.lower().split()
-contagem = {}
-
-for palavra in palavras:
-    if palavra in contagem:
-        contagem[palavras] += 1
+def situacao(nota):
+    if nota >= 7:
+        return "Aprovado"
+    elif nota >=5:
+        return "Recuperação"
     else:
-        contagem[palavras] = 1
-
-for palavra, quantidade in contagem.items():
-    print(f"{palavra}: {quantidade}")
+        return "Reprovado"
+    
+print(situacao(8.5))
+print(situacao(5))
+print(situacao(3))
