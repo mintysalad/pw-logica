@@ -1,5 +1,8 @@
-nome = input("Digite seu nome: ")
-idade = int(input("Digite sua idade: "))
-cidade = input("Digite sua cidade: ")
+a = float(input("Digite um número: "))
+b = float(input("Digite um outro número: "))
+dividir = a / b
+soma = a + b
+sub = a - b
+mult = a * b
 
-print(f"Seja bem-vindo {nome}. {nome} mora em {cidade} e tem {idade} anos.")
+print(f"{dividir}, {soma}, {sub}, {mult}")
