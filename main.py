@@ -1,6 +1,14 @@
-a = float(input("Digite um número: "))
-dividir = a / 2
-dobro = a * 2
-triplo = a * 3
+a = float(input("Digite um número: "))    
 
-print(f"Dobro: {dobro}, Triplo: {triplo}, Divisão: {dividir}")
+def metade(a):
+    return a / 2
+    
+def dobro(a):
+   return a * 2
+    
+def triplo(a):
+   return a * 2
+
+print(metade(a))
+print(dobro(a))
+print(triplo(a))
