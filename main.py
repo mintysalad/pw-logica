@@ -7,7 +7,7 @@ def dobro(a):
    return a * 2
     
 def triplo(a):
-   return a * 2
+   return a * 3
 
 print(metade(a))
 print(dobro(a))
