@@ -1,8 +1,6 @@
 a = float(input("Digite um número: "))
-b = float(input("Digite um outro número: "))
-dividir = a / b
-soma = a + b
-sub = a - b
-mult = a * b
+dividir = a / 2
+dobro = a * 2
+triplo = a * 3
 
-print(f"{dividir}, {soma}, {sub}, {mult}")
+print(f"Dobro: {dobro}, Triplo: {triplo}, Divisão: {dividir}")
